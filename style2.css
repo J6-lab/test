@@ -1,0 +1,43 @@
+
+
+
+
+.content{
+   
+    padding:40px;
+ 
+   
+    overflow-y:auto;
+}
+
+.content section{
+    padding:50px;
+      background-color:white;
+    margin-bottom:30px;
+  border-radius:8px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+a{
+    color: blue;          
+    text-decoration: none;
+     font-size: 18px;
+    font-weight: bold;
+}
+body{
+    margin:0;
+      display:flex;
+      justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.content{
+    text-align:center;
+}
+
+
+a:hover{
+      color: red;           
+    text-decoration: underline;
+}
